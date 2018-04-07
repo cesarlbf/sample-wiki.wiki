@@ -1,4 +1,4 @@
-<details>
+<details open >
   <summary>Click to expand</summary>
   whatever
 <details>
