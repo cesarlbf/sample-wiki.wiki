@@ -10,5 +10,14 @@
 
 <details>
   <summary>Mixer</summary>
-  whatever
+- Category A:
+  - Link 1
+  - Link 2
+  - Link 3
+  - Link 4
+- Category B:
+  - Link 1
+  - Link 2
+  - Link 3
+  - Link 4
 </details>
