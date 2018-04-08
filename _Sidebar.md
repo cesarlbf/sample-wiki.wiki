@@ -1,9 +1,11 @@
 <details open >
-  <summary>Click to expand</summary>
+  <summary>DEV</summary>
   whatever
+</details>
+
 <details>
-  <summary>Click to expand</summary>
+  <summary>Mixer</summary>
   whatever
 </details>
-</details>
+
 
