@@ -2,10 +2,10 @@
   <summary>DEV</summary>
 
 - Adapter:
-  -  [Adapter Dev Guide](/mixer/Mixer:-Adapter-Dev-Guide.md)
-  -  [Adapter Walkthrough](/mixer/Mixer:-Adapter-Walkthrough.md)
-  -  [Adapter Link 3](/mixer/Mixer:-Adapter-Dev-Guide.md)
-  -  [Adapter Link 4](/mixer/Mixer:-Adapter-Dev-Guide.md)
+  -  [Dev Guide](/mixer/Mixer:-Adapter-Dev-Guide.md)
+  -  [Walkthrough](/mixer/Mixer:-Adapter-Walkthrough.md)
+  -  [Link 3](/mixer/Mixer:-Adapter-Dev-Guide.md)
+  -  [Link 4](/mixer/Mixer:-Adapter-Dev-Guide.md)
 </details>
 
 <details>
