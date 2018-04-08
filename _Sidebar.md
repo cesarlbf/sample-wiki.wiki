@@ -10,6 +10,7 @@
 
 <details>
   <summary>Mixer</summary>
+
 - Category A:
   - Link 1
   - Link 2
