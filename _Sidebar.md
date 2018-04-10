@@ -37,8 +37,7 @@
 - [v0.5.1](./Versions/v0.5.1.md)
 </details>
 
-
-
+Others:
 - [Daily Builds](./Daily%20Builds.md)
 - [Istio Performance oriented setup FAQ](./Istio-Performance-oriented-setup-FAQ.md)
 - [On\-Call Playbook](./On-Call%20Playbook.md)
