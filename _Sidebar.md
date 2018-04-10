@@ -34,14 +34,14 @@
 - [v0.2.9](/Versions/v0.2.9.md)
 - [v0.3.0](/Versions/v0.3.0.md)
 - [v0.4.0](/Versions/v0.4.0.md)
-- [v0.5.1](/Versions/v0.5.1.md)
+- [v0.5.1](./Versions/v0.5.1.md)
 </details>
 
 
 
-- [Daily Builds](/Daily%20Builds.md)
-- [Istio Performance oriented setup FAQ](/Istio-Performance-oriented-setup-FAQ.md)
-- [On\-Call Playbook](/On-Call%20Playbook.md)
-- [Performance & Scalability WG decisions](/Performance-&-Scalability-WG-decisions.md)
-- [Vendor FAQ](/Vendor-FAQ.md)
-- [Working with CircleCI](/Working-with-CircleCI.md)
+- [Daily Builds](./Daily%20Builds.md)
+- [Istio Performance oriented setup FAQ](./Istio-Performance-oriented-setup-FAQ.md)
+- [On\-Call Playbook](./On-Call%20Playbook.md)
+- [Performance & Scalability WG decisions](./Performance-&-Scalability-WG-decisions.md)
+- [Vendor FAQ](./Vendor-FAQ.md)
+- [Working with CircleCI](./Working-with-CircleCI.md)
