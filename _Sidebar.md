@@ -39,9 +39,9 @@
 
 
 
-- [Daily Builds](/Daily\ Builds.md)
+- [Daily Builds](/Daily%20Builds.md)
 - [Istio Performance oriented setup FAQ](/Istio-Performance-oriented-setup-FAQ.md)
-- [On\-Call Playbook](/On-Call\ Playbook.md)
+- [On\-Call Playbook](/On-Call%20Playbook.md)
 - [Performance & Scalability WG decisions](/Performance-&-Scalability-WG-decisions.md)
 - [Vendor FAQ](/Vendor-FAQ.md)
 - [Working with CircleCI](/Working-with-CircleCI.md)
