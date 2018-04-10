@@ -22,7 +22,7 @@
 
 </details>
 
-<detail>
+<details>
   <summary>Versions</summary>
 
 - [v0.2.1](/Versions/v0.2.1.md)
